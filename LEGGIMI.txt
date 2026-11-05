@@ -1,0 +1,9 @@
+ALPENET STATIC DEMO - CONNECTED EDITION V3
+
+Estrai lo ZIP e trascina su Netlify Drop la cartella che contiene index.html. Nessuna build richiesta. Non trascinare lo ZIP senza estrarlo.
+
+Questa versione e una demo statica senza autenticazione reale, API, database o operazioni amministrative sul server. Atlante tecnologico, percorso interattivo dei dati, planner casa, Radar e glossario sono le novita V3. Configuratore, PDF, preferiti, ticket e note restano disponibili. I salvataggi sono locali. La copertura al civico si consulta nei portali ufficiali Open Fiber e FiberCop: non e importata automaticamente. Le note sono inserite dall utente. Il Network Lab distingue modelli teorici da misure HTTP reali verso questo stesso sito. Il test di trasferimento scarica 4 MB ed e facoltativo. Non e uno speed test completo della linea. Non inserire dati personali reali nei moduli dimostrativi; salva un indirizzo solo se desideri conservarlo su questo dispositivo.
+
+Il progetto full-stack Netlify e un archivio separato.
+
+Foto: Chensiyuan, CC BY-SA 4.0, dettagli in ASSET-LICENSES.md.
